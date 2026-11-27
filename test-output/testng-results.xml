@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-11-26T16:51:15 IST" name="Default suite" finished-at="2026-11-26T16:51:22 IST" duration-ms="7209">
+    <groups>
+    </groups>
+    <test started-at="2026-11-26T16:51:15 IST" name="Default test" finished-at="2026-11-26T16:51:22 IST" duration-ms="7209">
+      <class name="tests.LoginTest">
+        <test-method signature="verifyLogin()[pri:0, instance:tests.LoginTest@192d43ce]" started-at="2026-11-26T16:51:15 IST" name="verifyLogin" finished-at="2026-11-26T16:51:22 IST" duration-ms="7157" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyLogin -->
+      </class> <!-- tests.LoginTest -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>
